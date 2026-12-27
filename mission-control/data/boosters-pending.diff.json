@@ -1,7 +1,7 @@
 {
   "fromRevId": "1389993007",
-  "toRevId": "1393203894",
-  "generatedAt": "2026-12-25T01:24:21.690Z",
+  "toRevId": "1393443348",
+  "generatedAt": "2026-12-27T00:43:05.847Z",
   "changes": [
     {
       "sn": "B1080",
@@ -53,17 +53,21 @@
       "sn": "B1095",
       "kind": "changed",
       "fields": {
+        "status": {
+          "from": "Active, launch assigned",
+          "to": "Active"
+        },
         "description": {
           "from": "8 flights, last USSF-432, Nov 7, OCISLY",
-          "to": "9 flights, last OneWeb #21, Dec 7, LZ-4"
+          "to": "10 flights, last Starlink 15-21, Dec 26, OCISLY"
         },
         "flights": {
           "from": 8,
-          "to": 9
+          "to": 10
         },
         "last": {
           "from": "2026-11-07",
-          "to": "2026-12-07"
+          "to": "2026-12-26"
         }
       }
     },
